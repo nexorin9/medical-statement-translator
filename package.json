@@ -1,0 +1,27 @@
+{
+  "name": "medical-statement-translator",
+  "version": "1.0.0",
+  "description": "医保结算单可读翻译器 - 将专业医保结算单翻译为患者可读版本",
+  "main": "dist/cli/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "dev": "tsc && node dist/cli.js"
+  },
+  "keywords": [
+    "medical",
+    "insurance",
+    "statement",
+    "translator",
+    "chinese-medical"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}

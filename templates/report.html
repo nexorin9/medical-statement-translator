@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>医保结算单 - 报告模板</title>
+  <style>
+    /* 基础样式占位 - 实际样式在 htmlReportGenerator.ts 中定义 */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+                   'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    报告模板基础文件
+    实际HTML由 src/report/htmlReportGenerator.ts 动态生成
+    此文件仅作为模板参考
+  -->
+
+  <!-- 页眉区域 -->
+  <header class="header">
+    <h1>🏥 医保结算单</h1>
+    <div class="header-meta">[医院名称] · [科室名称] · [结算日期]</div>
+  </header>
+
+  <!-- 患者信息区域 -->
+  <section class="patient-info">
+    <h2>👤 患者信息</h2>
+    <div class="patient-details">
+      <!-- 患者详情 -->
+    </div>
+  </section>
+
+  <!-- 汇总卡片区域 -->
+  <section class="summary-cards">
+    <!-- 总费用、自费、医保、自付等卡片 -->
+  </section>
+
+  <!-- 通俗总结区域 -->
+  <div class="plain-summary">
+    💡 [通俗语言总结]
+  </div>
+
+  <!-- 费用明细表格区域 -->
+  <section class="detail-section">
+    <h2>📋 费用明细</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>项目名称</th>
+          <th>费用类别</th>
+          <th>支付类型</th>
+          <th>金额</th>
+          <th>金额说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- 费用明细行 -->
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 费用类别统计区域 -->
+  <section class="category-section">
+    <h2>📊 费用类别分布</h2>
+    <!-- 类别条形图 -->
+  </section>
+
+  <!-- 术语解释区域 -->
+  <section class="glossary-section">
+    <h2>📖 术语解释</h2>
+    <div class="glossary-grid">
+      <!-- 术语卡片 -->
+    </div>
+  </section>
+
+  <!-- 页脚区域 -->
+  <footer class="footer">
+    <p>由 [翻译器名称] 生成 · [生成时间]</p>
+    <p>本报告仅供参考，如有疑问请咨询医院医保办</p>
+  </footer>
+</body>
+</html>
